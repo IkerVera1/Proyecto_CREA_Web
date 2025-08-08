@@ -1,0 +1,3 @@
+crear commit: git commit -m "(mensaje)"
+crear push (actualizar pagina de github): git push origin main
+clonar repositorio (descargar el codigo en otra pc): git clone (direccion de github del repositorio) 

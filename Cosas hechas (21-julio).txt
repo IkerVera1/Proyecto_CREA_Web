@@ -1,0 +1,7 @@
+Cosas hechas
+- Diseño preliminar del sitio web
+- Codigo del sitio web
+- Codigo de los sensores y motores
+- Investigacion de materiales y costos
+- Plano de los circuitos
+- Presupuesto de los materiales

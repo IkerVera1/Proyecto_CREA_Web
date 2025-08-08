@@ -1,0 +1,15 @@
+Cosas hechas x semana
+Semana 1:
+ - Organización del tema de proyecto
+ Semana 2:
+- Division de tareas
+- Investigacion de materiales y costos
+- Diseño preliminar del sitio web
+ Semana 3:
+- Codigo preliminar del sitio web
+- Codigo preliminar de los sensores y motores
+Semana 4: 
+- Plano de los circuitos
+- Presupuesto de los materiales
+- Logo del proyecto
+- Diaseño 3D de la base del robot

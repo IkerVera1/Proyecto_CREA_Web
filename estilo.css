@@ -1,0 +1,66 @@
+    *{
+        padding: 0;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    header {
+        background-color: #d9bf0f;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+        
+    }
+
+    header ul {
+        list-style-type: none;
+        display: flex;
+    }
+
+    header li a {
+        text-decoration: none;
+        font-size: 30px;
+        color: black;
+        padding: 20px;
+        display: block;
+    }
+
+    header li:hover {
+        background-color: #68aca4;
+    }
+    .mapa { 
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+    }
+    .Datos {
+        text-align: center;
+        font-size: 40px;
+    }
+    .textoDatos {
+        text-align: left;
+        font-size: 30px;
+        width: 1600px;
+        margin: 0px auto;
+    }
+    footer {
+        background-color: black;
+        font-size: 20px;
+        color: white;
+        text-align: center;
+        height: 50px;
+        line-height: 50px;
+    }
+    .que_somos {
+        font-size: 25px;
+        text-align: left;
+    }
+    .parrafo {
+        font-size: 20px;
+        text-align: left;
+        margin: 1% 50% 0% 0%;
+        text-align: justify;
+    }
+    .imagen {
+        align-items: right;
+    }
